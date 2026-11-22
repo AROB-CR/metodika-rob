@@ -1,6 +1,8 @@
-# Sportovní trénink (Jakub Šrom)
+# Sportovní trénink
 
-Podstatou sportovního tréninku je je dosažení maximální individuální nebo týmové výkonnosti ve zvolené sportovní disciplíně vymezené pravidly. [^1] Jedná se o postupný a systematický proces přípravy jedince na zátěž, v tomto případě k závodu v ROB.
+**Jakub Šrom**
+
+Podstatou sportovního tréninku je je dosažení maximální individuální nebo týmové výkonnosti ve zvolené sportovní disciplíně vymezené pravidly.[^1] Jedná se o postupný a systematický proces přípravy jedince na zátěž, v tomto případě k závodu v ROB.
 
 ## Klíčové principy úspěšného tréninku
 Aby trénink přinášel cílené výsledky, měl by dodržovat následůjící principy:

@@ -8,7 +8,7 @@ Počátky ROB sahají do dvacátých let minulého století a jsou spjaté s rad
 Závody i pravidla se od současné podoby značně lišily. Vysílače vysílaly trvale každý na jiné frekvenci, závodníci až na výjimky nepracovali s mapami a veškeré zaměřování prováděli pouze s přijímačem. Později se pro zvýšení nároků na závodníky rozdělilo vysílání do pětiminutových cyklů a vysílače začaly vysílat na jediné frekvenci po celou dobu závodu.
 První Mistrovství světa se uskutečnilo v roce 1980 v Polsku, druhé v roce 1984 v Norsku, třetí v roce 1986 v Jugoslávii. 
 
-Poměrně dlouho se na vrcholných soutěžích běhaly pouze dva závody na klasické trati v pásmu 144 MHz a 3,5 Mhz. V roce 2011 došlo k přidání sprintu na ME v Rumunsku a v závod ve foxoringu se na program dostal v roce 2012 v Srbsku.
+Poměrně dlouho se na vrcholných soutěžích běhaly pouze dva závody na klasické trati v pásmu 144 MHz a 3,5 MHz. V roce 2011 došlo k přidání sprintu na ME v Rumunsku a v závod ve foxoringu se na program dostal v roce 2012 v Srbsku.
 
 ### Historie ROB v ČR
 První oficiální soutěž v ROB v Československu se uskutečnila 14. června 1954 v Praze-Kobylisích. Zúčastnilo se ji 15 účastníků (včetně rozhodčích) v pásmu 3,5 MHz. V roce 1959 se začaly pořádat závody v ROB na úrovni okresů a během roku 1960 se pravidelně začaly organizovat soutěže od okresních přeborů až po Mistrovství republiky. První Mistrovství ČSSR se uskutečnilo 29. 9. – 2.10. 1960 v Klánovicích u Prahy a zúčastnilo se ho 16 závodníků.
