@@ -1,0 +1,4 @@
+# Obecná taktická příprava
+Obecnou taktickou přípravou se rozumí příprava bez uvažování konkrétní soutěže či terénu. Jejím cílem je naučit závodníka správně vyhodnocovat situace a provést správné (nebo alespoň přiměřeně vhodné) řešení. Obvykle při ni hrají velkou roli zkušenosti z tréninku a předchozích závodů, proto zejména u nováčků má smysl soustředit se na základní principy a detaily nechávat na později.
+
+Důležitou roli v obecné přípravě mají pravidla ROB, zejména části o stavbě tratí (směrné časy, maximální délky tratí, maximální délky koridorů atd.) a průběhu samotného závodu. Závodníci by měli být s pravidly (či minimálně s klíčovými body) dobře seznámeni. Toho se dá kromě vlastního studia pravidel docílit i hravou formou jakožto doplňkovou aktivitou.
