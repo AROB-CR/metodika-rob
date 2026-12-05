@@ -4,7 +4,7 @@ Přijímače pro ROB jsou z hlediska požadovaných funkcí velmi jednoduché --
 Moderní přijímače většinou kromě analogových obvodů zpracovávají signál i digitálně. To umožňuje použít další funkce, jako je přesnější dolaďování, uložení frekvencí do paměti či automatické upozornění na konec relace. Někteří výrobci začali experimentovat s zapojením displejů a automatických atenuátorů do konstrukce přijímačů, což výrazně mění samotné zaměřování. V ČR se však stále běhá hlavně na manuální ovládání a proto tyto funkce nebudou dále rozebírány.
 
 ## Přijímače pro pásmo 3,5 MHz
-V pásmu 3,5 MHz se vlna díky své relativně velké délce (cca 85,66 m -- odtud název osmdesátka) šíří napřímo, bez odrazů od terénních překážek. Díky tomu roste hlasitost při příjmání signálu exponenciálně.
+V pásmu 3,5 MHz se vlna díky své relativně velké délce (cca 85,66 m -- odtud název osmdesátka) šíří napřímo, bez odrazů od terénních překážek. Díky tomu roste hlasitost při příjmání signálu exponenciálně s přibližováním k vysílači.
 
 ![Šíření signálu v pásmu 3,5 MHz.](../../img/technologie_prijimace_sireni_80m.jpg)
 *Šíření signálu v pásmu 3,5 MHz. [Zdroj](https://ardf.cz/images_obsah/1225903406-trenink-mladeze.pdf)*

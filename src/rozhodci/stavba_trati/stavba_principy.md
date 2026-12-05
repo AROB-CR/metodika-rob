@@ -3,7 +3,7 @@ Stavba tratí je proces vyžadující kreativitu, znalost pravidel, ale i samotn
 
 Klíčová otázka, kterou by si měl stavitel položit, je stejná jako v klasickém OB: **Máš chuť si svou trať proběhnout?** Pokud ne, tak jsou na místě úpravy.
 
-Pro stavbu tratí na soutěžích ROB je nutné mít maximálně o stupeň nižší třídu rozhodčího, než je stupeň soutěže.[^1] Rozhodčí s třídou R2 tak může stavět tratě i na závodech 1. stupně. Pokud se stavbou tratí daný rozhodčí začíná, o to víc by měl dbát na konzultace s někým zkušenějším (viz sekce [Oponentura](#oponentura)).
+Pro stavbu tratí na soutěžích ROB je nutné mít maximálně o stupeň nižší třídu rozhodčího, než je stupeň soutěže.[^1] Rozhodčí s třídou R2 tak může stavět tratě i na závodech 1. stupně. Pokud se stavbou tratí daný rozhodčí začíná, o to víc by měl dbát na konzultace s někým zkušenějším (viz kapitola [Oponentura](#oponentura)).
 
 ## Směrné časy a počty kontrol
 Podle pravidel ROB je pro stavitele při stavbě zásadní:

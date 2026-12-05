@@ -14,7 +14,7 @@ Následující stupnice slouží k rozdělení svěřenců dle adekvátních tec
 
 ### Začátečník
 
-Jako začátečníka označujeme někoho, kdo se seznamuje se s ROB, má malé technické i orientační schopnosti. Pro začátečníky obvykle bývá ROB velmi náročný, jelikož vyžaduje kombinaci mnoha technických i fyzických prvků najednou (běh v terénu, zaměřování, orientaci v mapě, zákresy...). Ne vždy se musí jednat o dítě - viz sekce [Trénink dospělých nováčků](technika_dospeli_novacci.md).
+Jako začátečníka označujeme někoho, kdo se seznamuje se s ROB, má malé technické i orientační schopnosti. Pro začátečníky obvykle bývá ROB velmi náročný, jelikož vyžaduje kombinaci mnoha technických i fyzických prvků najednou (běh v terénu, zaměřování, orientaci v mapě, zákresy...). Ne vždy se musí jednat o dítě - viz kapitola [Trénink dospělých nováčků](technika_dospeli_novacci.md).
 
 Cílem začátečníka je tak zvládnout správně absolvovat trénink / závod s nalezením všech určených kontrol. Nemá smysl aplikovat pokročilé koncepty (přesné držení azimutu, odhadování stavby trati atd.), jelikož začátečníky spíše matou, než by jim pomáhaly.
 
