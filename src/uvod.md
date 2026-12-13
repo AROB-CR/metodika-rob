@@ -17,3 +17,4 @@ Poděkování patří všem, kteří přispěli k sepsání této metodiky, ať 
 - Pavel Kolský
 - Jakub Šrom
 - Tomáš Hamouz
+- Jiří Pavlů

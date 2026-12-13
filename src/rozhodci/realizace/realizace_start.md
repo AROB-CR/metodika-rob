@@ -2,6 +2,8 @@
 
 Správně zorganizovaný start dokáže ušetřit značné množství problémů a závodníkům přináší lepší dojem ze soutěže jako takové. Na startu není potřeba velké množství pořadatelů, minimálně však tři (vyvolávání, předávání map a startér). Start by měl být spojen s cílem ideálně přes pojítko, případně přes telefonní síť pro předávání aktuálních informací (změny čipu atd.). Pokud nelze start propojit přímo, komunikuje se přes dispečink.
 
+Podle pravidel musí být na místě startu do startu posledního závodníka přítomen **vedoucí startu** a pokud jsou použity náhradní přijímače, musí až **do ukončení závodu** zůstat na startu alespoň jeden pořadatel, aby se závodníci mohli vrátit v případě poruchy.
+
 ## Koncepce startu
 Start by měl obsahovat:
 - Prostor na odevzdání přijímačů
