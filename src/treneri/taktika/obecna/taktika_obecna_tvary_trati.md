@@ -12,7 +12,7 @@ Pravidla ROB dávají staviteli poměrně volnou ruku ohledně umístění kontr
 
 V kombinaci s znalostí umístění startu a cíle v předstartovní přípravě se však dá poměrně dobře odhadovat, jakým způsobem bude trať vedena a následně od toho odvíjet volbu pořadí. Díky poměrně limitovanému počtu kontrol (zejména na klasických tratích) lze vycházet ze standardních tvarů a jejich drobných variací. 
 
-Odhadem tvaru tratí se rozumí celková koncepce trati, než přesná umístění jednotlivých kontrol. Na základě takového odhadu lze provádět diskuzi nad pořadím a  přibližnými postupy mezi kontrolami, včetně odběhů ze startovního kolečka a doběhu do cílového.
+Odhadem tvaru tratí se rozumí analýza celkové koncepce trati, spíše než přesného umístění jednotlivých kontrol. Na základě takového odhadu lze provádět diskuzi nad pořadím a  přibližnými postupy mezi kontrolami, včetně odběhů ze startovního kolečka a doběhu do cílového.
 
 Důležité je však tento odhad brát jen jako pomůcku a nevázat se na něj v momentě, kdy se realita ukáže být odlišná. Tato chyba se stává často i zkušeným závodníkům, když podvědomně stáčí směr tak, aby souhlasil s jejich odhadem. Někteří stavitelé zcela úmyslně staví tratě tak, aby sváděly ke špatnému jednání od prvního momentu a je poměrně jednoduché tomuto uvěřit. 
 

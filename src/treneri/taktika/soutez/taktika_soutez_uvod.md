@@ -1,0 +1,3 @@
+# Taktická příprava na konkrétní soutěž
+
+Taktická příprava na konkrétní soutěž se skládá ze dvou částí: předsoutěžní a předstartovní. Cílem předsoutěžní části je získání co největšího množství veřejně dostupných informací o soutěži a z nich následně sestavit hrubý taktický plán. Předstartovní příprava už následně dolaďuje taktiku pro samotný závod s ohledem na zjištění přesných lokací startu, cíle, startovních koridorů atd.
